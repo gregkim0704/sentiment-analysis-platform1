@@ -1,0 +1,27 @@
+# Core dependencies for Multi-Stakeholder Sentiment Analysis Web Platform
+fastapi==0.110.0
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+pydantic>=2.6
+requests>=2.31
+beautifulsoup4
+schedule
+nltk
+spacy>=3.7
+transformers>=4.38
+scikit-learn
+streamlit
+plotly
+python-jose[cryptography]
+bcrypt
+python-dotenv
+# smtplib is part of Python standard library, no pip install needed
+
+# Optional/Recommended for production or development
+# celery           # for scalable background jobs and periodic reports
+# gunicorn         # for production server
+# pytest           # for automated testing
+# alembic          # for DB migration
+# redoc            # for enriched API docs
+# fastapi[all]     # for enriched API docs
