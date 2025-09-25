@@ -25,3 +25,4 @@ python-dotenv
 # alembic          # for DB migration
 # redoc            # for enriched API docs
 # fastapi[all]     # for enriched API docs
+pydantic-settings
