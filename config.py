@@ -1,6 +1,7 @@
 import os
 from typing import List, Optional
-from pydantic_settings import BaseSettings, Field
+from pydantic_settings import BaseSettings
+from pydantic import Field
 
 class Config(BaseSettings):
     # General
